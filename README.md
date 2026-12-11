@@ -16,6 +16,5 @@ Generative AI was used to help explain concepts, troubleshoot code, and draft or
 - Project 5 Chapter 8: Dimensionality Reduction<br>
 - Project 6 Chapter 10: Artificial Neural Networks<br>
 - Project 7 Chapter 16: Natural Language Processing<br>
-
 ## Link to the Project Notebooks<br>
-The Google Drive folder link will be added after the projects are organized.<br>
+[View Durga’s AI_For_Business projects on Google Drive](https://drive.google.com/drive/folders/1xC-uUCcdxq7xjcHt7bSvf0LxB_x7Dc4j)<br>
